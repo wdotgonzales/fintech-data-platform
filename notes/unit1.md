@@ -4,7 +4,7 @@
 1. Work through the SQLBolt lessons on filtering, sorting, joins and the order of execution of a query. Skim what you already know. - Done
 2. Read the PostgreSQL tutorial chapters on joins and aggregate functions. - Done
 3. Complete the Simple SQL Queries and Joins and Subqueries sets on pgexercises.com. - Done
-4. Solve 5 easy problems tagged joins or aggregation on DataLemur or the LeetCode SQL 50 plan.
+4. Solve 5 easy problems tagged joins or aggregation on DataLemur or the LeetCode SQL 50 plan. - Done
 
 ### Knowledge check
 
